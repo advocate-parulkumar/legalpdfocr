@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+output/
+Data/
+.DS_Store
+ocr_env/
